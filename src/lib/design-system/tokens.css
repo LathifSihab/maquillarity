@@ -1,0 +1,128 @@
+/*
+ * MAQUILLARTY design tokens — single source of truth for colour, type, space and motion.
+ * Source: MAQUILLARTY brandbook (December 2026). Usage rules: .claude/rules/design-system.md
+ * Components use the semantic tokens (second block), not the brand palette directly.
+ */
+
+:root {
+	/* Brand palette (brandbook p. 5). Usage ratio: ivory 55, nude 18, blush 12, espresso 7,
+	   champagne 4, taupe 3, dusty rose 1. */
+	--brand-warm-ivory: #faf7f4;
+	--brand-soft-blush: #ebc9cc;
+	--brand-nude-beige: #d8c5b5;
+	--brand-champagne: #d7c2a0;
+	--brand-dusty-rose: #b9858c;
+	--brand-warm-taupe: #76665f;
+	--brand-deep-espresso: #332b2a;
+	/* Derived for accessible actions (OP-10): 5.2:1 on warm ivory, 5.5:1 with white. */
+	--brand-rose-deep: #965660;
+
+	/* Semantic colours */
+	--color-canvas: var(--brand-warm-ivory);
+	--color-surface-soft: var(--brand-soft-blush);
+	--color-surface-base: var(--brand-nude-beige);
+	--color-surface-inverse: var(--brand-deep-espresso);
+	--color-text: var(--brand-deep-espresso);
+	--color-text-muted: var(--brand-warm-taupe);
+	--color-text-inverse: var(--brand-warm-ivory);
+	--color-accent: var(--brand-champagne);
+	--color-accent-warm: var(--brand-dusty-rose);
+	--color-action: var(--brand-rose-deep);
+	--color-action-hover: #7e4750;
+	--color-on-action: var(--brand-warm-ivory);
+	--color-line: var(--brand-nude-beige);
+	--color-line-strong: var(--brand-warm-taupe);
+	--color-focus: var(--brand-deep-espresso);
+	--color-error: #9b2c2c;
+	--color-success: #3f6b4a;
+
+	/* Typography (brandbook p. 6, OP-09) */
+	--font-display: 'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif;
+	--font-body: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+
+	--weight-light: 300;
+	--weight-regular: 400;
+	--weight-medium: 500;
+	--weight-semibold: 600;
+
+	/* Fluid type scale: min at 375px, max at 1280px viewport */
+	--text-display: clamp(3rem, 2.1rem + 3.8vw, 5rem);
+	--text-h1: clamp(2.5rem, 1.95rem + 2.3vw, 3.75rem);
+	--text-h2: clamp(2rem, 1.65rem + 1.5vw, 2.75rem);
+	--text-h3: clamp(1.5rem, 1.35rem + 0.65vw, 1.875rem);
+	--text-lead: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
+	--text-body: 1rem;
+	--text-small: 0.875rem;
+	--text-label: 0.75rem;
+	--text-cta: 0.8125rem;
+
+	--leading-tight: 1.1;
+	--leading-heading: 1.2;
+	--leading-body: 1.7;
+
+	--tracking-display: -0.01em;
+	--tracking-normal: 0;
+	--tracking-label: 0.14em;
+	--tracking-cta: 0.16em;
+
+	--measure: 65ch;
+
+	/* Space: 4px base */
+	--space-1: 0.25rem;
+	--space-2: 0.5rem;
+	--space-3: 0.75rem;
+	--space-4: 1rem;
+	--space-5: 1.5rem;
+	--space-6: 2rem;
+	--space-7: 3rem;
+	--space-8: 4rem;
+	--space-9: 6rem;
+	--space-10: 8rem;
+	--space-section: clamp(4rem, 2.5rem + 6vw, 8rem);
+
+	/* Layout */
+	--container-max: 75rem;
+	--container-narrow: 45rem;
+	--gutter: clamp(1.25rem, 0.8rem + 2vw, 2.5rem);
+
+	/* Shape: refined and near-square; arches only for imagery */
+	--radius-none: 0;
+	--radius-sm: 2px;
+	--radius-md: 4px;
+	--radius-arch: 999px 999px 0 0;
+	--radius-pill: 999px;
+
+	--border-hairline: 1px solid var(--color-line);
+	--border-strong: 1px solid var(--color-line-strong);
+
+	--shadow-soft: 0 12px 32px -16px rgb(51 43 42 / 0.18);
+
+	/* Focus */
+	--focus-ring: 2px solid var(--color-focus);
+	--focus-offset: 3px;
+
+	/* Controls */
+	--control-height: 2.75rem;
+	--control-height-lg: 3.25rem;
+	--icon-size: 1.5rem;
+
+	/* Motion: calm, never bouncy */
+	--duration-fast: 150ms;
+	--duration-base: 250ms;
+	--duration-slow: 400ms;
+	--ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+	--ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+	/* Layers */
+	--z-header: 100;
+	--z-menu: 200;
+	--z-dialog: 300;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	:root {
+		--duration-fast: 0ms;
+		--duration-base: 0ms;
+		--duration-slow: 0ms;
+	}
+}

@@ -1,0 +1,61 @@
+/*
+ * Self-hosted brand fonts (OP-09 proposal, PRIV-06: no third-party font CDN).
+ * Latin subset .woff2 files in static/fonts/, SIL Open Font License (licence files alongside).
+ * Faces: .claude/design-system/foundations/typography.md
+ */
+
+@font-face {
+	font-family: 'Cormorant Garamond';
+	font-style: normal;
+	font-weight: 300;
+	font-display: swap;
+	src: url('/fonts/cormorant-garamond-latin-300-normal.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Cormorant Garamond';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('/fonts/cormorant-garamond-latin-400-normal.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Cormorant Garamond';
+	font-style: italic;
+	font-weight: 400;
+	font-display: swap;
+	src: url('/fonts/cormorant-garamond-latin-400-italic.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Cormorant Garamond';
+	font-style: normal;
+	font-weight: 500;
+	font-display: swap;
+	src: url('/fonts/cormorant-garamond-latin-500-normal.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Montserrat';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('/fonts/montserrat-latin-400-normal.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Montserrat';
+	font-style: normal;
+	font-weight: 500;
+	font-display: swap;
+	src: url('/fonts/montserrat-latin-500-normal.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Montserrat';
+	font-style: normal;
+	font-weight: 600;
+	font-display: swap;
+	src: url('/fonts/montserrat-latin-600-normal.woff2') format('woff2');
+}

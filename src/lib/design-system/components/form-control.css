@@ -1,0 +1,39 @@
+/*
+ * Shared look of text inputs, text areas and selects, and of field errors and hints.
+ * Imported by the form components. Spec: .claude/design-system/components/form-field.md
+ */
+
+.field__control {
+	width: 100%;
+	min-height: var(--control-height);
+	padding-inline: var(--space-4);
+	border: var(--border-strong);
+	border-radius: var(--radius-sm);
+	background: var(--color-canvas);
+	color: var(--color-text);
+	font: inherit;
+}
+
+textarea.field__control {
+	min-height: 7rem;
+	padding-block: var(--space-3);
+	resize: vertical;
+}
+
+.field__control[aria-invalid='true'] {
+	border: 2px solid var(--color-error);
+}
+
+.field__hint,
+.field__error {
+	margin: 0;
+	font-size: var(--text-small);
+}
+
+.field__hint {
+	color: var(--color-text-muted);
+}
+
+.field__error {
+	color: var(--color-error);
+}
